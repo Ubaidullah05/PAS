@@ -5,8 +5,8 @@
   "type": "module",
   "description": "Passport Automation System front-end - React + Vite + Vanilla CSS3",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "lint": "eslint src",
     "test": "vitest run"
